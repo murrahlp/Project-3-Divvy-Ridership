@@ -1,0 +1,11 @@
+latitude,longitude,elevation,utc_offset_seconds,timezone,timezone_abbreviation
+41.85271,-87.65361,179.0,-21600,America/Chicago,GMT-6
+
+time,rain_sum (inch),snowfall_sum (inch),wind_speed_10m_max (mp/h),temperature_2m_mean (°F)
+2026-12-01,0.000,0.000,9.1,36.0
+2026-12-02,0.000,0.000,6.6,39.3
+2026-12-03,0.000,0.000,9.8,50.2
+2026-12-04,0.449,0.000,13.3,50.7
+2026-12-05,0.039,0.000,8.1,50.7
+2026-12-06,1.189,0.000,20.1,48.6
+2026-12-07,0.039,0.000,21.7,41.1
