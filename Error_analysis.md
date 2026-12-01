@@ -1,4 +1,4 @@
-# Forecasting Error Analysis & Operational Interpretation
+# Forecasting Error Analysis
 
 ## 1. Holdout Error Benchmark Summary
 Evaluated on the final 30% chronological holdout window (mid-September through December 31, 2025; ~110 days) the **Linear Regression** model achieved a Mean Absolute Error (MAE) of **2,600 rides/day**, improving upon the naive 7-day lag baseline (**3,141 rides/day**) by **541 rides/day (-17.2%)**:
