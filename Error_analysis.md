@@ -21,3 +21,17 @@ Because the model predicts citywide daily demand from five daily weather and wee
    - Using only a binary `is_weekend` indicator omits federal holidays (Thanksgiving, Black Friday, Christmas week) and major Chicago events. As a result, the model **over-predicts** weekday holidays when commuter traffic drops sharply, and **under-predicts** high-attendance weekend festivals or unseasonably warm fall weekends.
 4. **Upstream Weather Forecast Uncertainty (Days 1–7):**
    - The **2,600 rides/day** MAE reflects evaluation using realized historical weather. In live seven-day operations, weather forecast accuracy declines beyond Days 1–3—meaning Day 5–7 ridership projections carry wider practical error bands if forecasted dry conditions shift to rain or snow.
+  
+### Sub-Model Segment Error Breakdown
+
+In addition to total daily demand, separate linear models were evaluated across fleet type and rider type on the same 30% chronological holdout window:
+
+| *Target Segment* | *Holdout MAE (Rides/Day)* |
+| :--- | :--- | 
+| **Classic Bike Rides** | 733 | 
+| **Electric Bike Rides** | 2,056 |
+| **Casual Rides** | 1,257 | 
+| **Member Rides** | 2,091 | 
+
+5. *Feature Significance & Compound Storm Floor Risk:*
+- OLS coefficient testing confirms that **mean temperature** (+361.5 rides/°F), **rainfall** (-7,101.3 rides/inch), and **max wind speed** (-329.9 rides/mph) drive all statistically significant variance, whereas `snowfall_sum` and `is_weekend` are statistically insignificant. 
