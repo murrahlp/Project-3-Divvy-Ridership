@@ -1,31 +1,32 @@
-# Operational Recommendations for Morning Bike Staging & Fleet Management
-
-## 1. Tie Morning Staging Targets to the Five Weather-Calendar Regimes
-Rather than relying on static monthly averages or assuming next week will mirror last week, use our five operational day-type regimes  and seven-day forecast to set daily citywide fleet targets:
-
-| Operational Regime | Typical Conditions | Avg Daily Rides | Member vs. Casual Split | Morning Staging & Staffing Action |
-| :--- | :--- | :---: | :---: | :--- |
-| **Warm, Calm Workdays** | ~64.2°F, 0.1" precip, 8.6 mph wind | **21,013** | 13,747 member / 7,265 casual | Run **100% standard commuter deployment**. Prioritize early-morning rebalancing into transit hubs, Loop office corridors, and residential feeder stations before 7:30 AM. |
-| **Dry Weekends** | ~52.0°F, 0.0" precip, 10.8 mph wind | **15,773** | 8,282 member / 7,491 casual | Shift spatial staging from business districts to **recreational and lakefront corridors** (Lakefront Trail, parks, entertainment districts) to serve surging casual demand. |
-| **Rainy, Windy Days** | ~54.9°F, 0.8" rain, 14.5 mph wind | **11,709** | 8,020 member / 3,689 casual | Cut morning staging volume and rebalancing van shifts by **~40%–45%** relative to warm workdays. |
-| **Cold, Dry Workdays** | ~35.0°F, 0.0" precip, 13.9 mph wind | **8,934** | 6,820 member / 2,115 casual | Scale fleet deployment to **~40% of peak capacity** and concentrate bikes along core commuter routes (76%+ member share). |
-| **Freezing, Snowy Days** | ~28.5°F, 2.2" snow, 14.9 mph wind | **3,815** | 2,929 member / 886 casual | Reduce field operations and shift technician hours to snow clearance, dock safety, and preventive maintenance. |
+# Morning Bike Staging (Dec 1–7, 2026)
+**Prepared for:** Operations Management | **Forecast Issue Date:** Dec 1, 2026
 
 ---
 
-## 2. Manage Fleet Mix (E-Bikes vs. Classic Bikes) by Weather Condition
-- **Prioritize E-Bike Availability Year-Round:** Electric bikes drive **60%–65% of daily ridership** across nearly all weather regimes. Prioritize battery-swap routes and charging replenishment on warm workdays and dry weekends when e-bike turnover is highest.
-- **Protect Classic Bike Supply During Sub-Zero Cold Snaps:** During extreme cold events (such as January 21 at -1.4°F, when classic bikes accounted for **82%** of all trips), sub-zero temperatures degrade battery range and rider preference shifts toward mechanical bikes. Stage well-maintained classic bikes at core commuter hubs ahead of sub-zero alerts.
+## 1. Day-by-Day Morning Staging Targets
+
+| Forecast Date | Expected Weather | Total Bikes Needed | Fleet Mix (E-Bike / Classic) | Rider Mix (Member / Casual) | Morning Staging & Staffing Action |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Tue, Dec 1** | Cold & Dry (36°F, 9.1 mph wind) | **10,860** | 7,016 / 3,844 | 8,065 / 2,795 | **Commuter Baseline:** Stage ~50% of peak capacity; focus on major rail/bus hubs and downtown office corridors before 7:30 AM. |
+| **Wed, Dec 2** | Cool & Calm (39°F, 6.6 mph wind) | **12,878** | 8,332 / 4,545 | 9,079 / 3,798 | **Moderate Ramp-Up:** Add ~2,000 bikes along residential feeder routes as lighter winds bring out more riders. Swap batteries overnight for Thu peak. |
+| **Thu, Dec 3** | Mild & Dry (50°F, 9.8 mph wind) | **15,763** | 10,154 / 5,609 | 10,576 / 5,187 | **Peak Workday Push:** Highest workday demand of the week. Maximize charged e-bike availability. |
+| **Fri, Dec 4** | Rainy & Breezy (51°F, 0.45" rain, 13.3 mph wind) | **11,600** | 7,571 / 4,029 | 8,352 / 3,248 | **Weather Pullback:** Concentrate bikes strictly at core transit transfer stations.|
+| **Sat, Dec 5** | Mild Weekend (51°F, 0.04" drizzle, 8.1 mph wind) | **15,950** | 9,970 / 5,980 | 8,225 / 7,724 | **Recreational Surge:** Highest total demand of the week, with casual riders nearly matching members. Shift bikes from business districts to the Lakefront Trail, parks, and entertainment zones. |
+| **Sun, Dec 6** | Heavy Rain & Gale Winds (49°F, 1.19" rain, 20.1 mph wind) | **3,065** | 1,901 / 1,164 | 1,415 / 1,650 | **Storm Stand-Down:** Focus on indoor repairs, battery charging, and dock maintenance. |
+| **Mon, Dec 7** | Cold & Very Windy (41°F, 21.7 mph wind) | **8,270** | 5,252 / 3,018 | 6,816 / 1,454 | **Lean Commuter Restart:** High winds push casual ridership below 1,500. Stage lower amount along core commuter routes only. |
 
 ---
 
-## 3. Build a ±2,600-Ride Operational Buffer Around Daily Forecasts
-- **Use Forecasted Weather Over Last Week's Ridership:** Our forecasting model reduces daily prediction error by **541 rides/day** compared to using the same weekday from the prior week (`MAE = 2,600` vs. `3,141` rides/day), giving managers an earlier signal when incoming weather fronts will disrupt demand.
-- **Manage Asymmetric Operational Risks:**
-  - **Under-Prediction Risk (Warm, Dry Weekends >65°F):** Unseasonably warm weekends trigger sharp casual-rider surges and empty docks at recreational hubs—stage extra reserve bikes at high-traffic lakefront and transit stations on Friday evenings.
+## 2. Overnight & Pre-7:30 AM Dispatch Priorities
 
+* **Prioritize Overnight Battery Swaps Ahead of Peak Days:** E-bikes consistently represent **62% to 65%** of predicted daily demand across the entire week. Schedule heavy battery-swap on **Wednesday night (Dec 2)** and **Friday night (Dec 4)** so stations start Thursday and Saturday with fully charged e-bikes.
+* **Match Staging Zones to Rider Type:**
+  * **Workdays (Tue–Fri, Mon):** Members drive **67% to 82%** of trips. Front-load bikes at Metra/CTA stations and residential commuter origins before 7:30 AM, then clear downtown Loop docks midday.
+  * **Mild Weekends (Sat, Dec 5):** Casual riders jump to **48%** of volume (**7,724 rides**). Pre-stage extra bikes along lakefront paths, parks, and retail corridors on Friday evening to prevent afternoon stockouts.
+* **Use Storm Windows for Maintenance:** When heavy rain (over 1 inch) and 20+ mph winds hit—such as **Sunday, Dec 6**—ridership drops by ~80%.
 ---
 
-## 4. Next Steps to Improve Operational Precision
-- **Integrate Station-Level Inventory Data:** Citywide daily forecasts accurately guide total fleet sizing and shift staffing, but pairing them with station-level morning fill rates will pinpoint exactly which docks require truck rebalancing first.
-- **Track Multi-Year History & Holiday Calendars:** Because 2025 represents a single calendar year, adding 2026+ history and explicit holiday/event flags will separate recurring seasonal patterns from one-off festivals or anomalous weather spells.
+## 3. Operational Guardrails for Daily Planning
+
+* **Plan Around Daily Forecast Swings (±2,600 Rides):** Weather-driven targets narrow that daily uncertainty to **±2,600 rides**, so keep a small reserve of bikes at central depots on peak mild days (Dec 3 and Dec 5) to relieve unexpected midday stockouts.
+* **Watch the Key Weather Thresholds:** Historical ridership patterns show that every **1 inch of rain reduces daily trips by ~7,100**, and every **10 mph increase in wind cuts ~3,300 trips**. Use these rules of thumb to scale down morning van deployments whenever rain or wind forecasts worsen overnight.
