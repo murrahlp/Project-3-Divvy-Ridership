@@ -16,8 +16,6 @@ Evaluated on the final 30% chronological holdout window (mid-September through D
    - Training on the first 70% of 2025 (January–mid-September) exposes the model primarily to warming spring and peak summer weather, while the 30% test set (mid-September–December) evaluates cooling autumn and early winter conditions. Because shorter autumn daylight hours and post-summer behavioral shifts dampen ridership faster than temperature alone predicts, the linear model tends to **over-predict** on mild October and November days.
 2. **Unmodeled Holidays & Local Events:**
    - Using only a binary `is_weekend` indicator omits federal holidays (Thanksgiving, Black Friday, Christmas week) and major Chicago events. As a result, the model **over-predicts** weekday holidays when commuter traffic drops sharply, and **under-predicts** high-attendance weekend festivals or unseasonably warm fall weekends.
-3. **Upstream Weather Forecast Uncertainty (Days 1–7):**
-   - The **2,600 rides/day** MAE reflects evaluation using realized historical weather. In live seven-day operations, weather forecast accuracy declines beyond Days 1–3—meaning Day 5–7 ridership projections carry wider practical error bands if forecasted dry conditions shift to rain or snow.
   
 ### Sub-Model Segment Error Breakdown
 
