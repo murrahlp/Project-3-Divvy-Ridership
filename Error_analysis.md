@@ -3,7 +3,7 @@
 ## 1. Holdout Error Benchmark Summary
 Evaluated on the final 30% chronological holdout window (mid-September through December 31, 2025; ~110 days) the **Linear Regression** model achieved a Mean Absolute Error (MAE) of **2,600 rides/day**, improving upon the 7-day lag baseline (**3,141 rides/day**) by **541 rides/day**:
 
-| Model / Benchmark | Predictors Used | Holdout MAE (Rides/Day) | 
+| Model / Benchmark | Predictors Used | MAE (Rides/Day) | 
 | :--- | :--- | :---: |
 | **Lag Baseline** | Realized rides from 7 days prior | **3,141** |
 | **Linear Regression Model** | `temperature_2m_mean (°F)`, `precipitation_sum (inch)`, `snowfall_sum (inch)`, `wind_speed_10m_max (mp/h)`, `is_weekend` | **2,600** |
@@ -24,7 +24,7 @@ Because the model predicts citywide daily demand from five daily weather and wee
 
 In addition to total daily demand, separate linear models were evaluated across fleet type and rider type on the same 30% chronological holdout window:
 
-| *Target Segment* | *Holdout MAE (Rides/Day)* |
+| *Target Segment* | *MAE (Rides/Day)* |
 | :--- | :--- | 
 | **Classic Bike Rides** | 733 | 
 | **Electric Bike Rides** | 2,056 |
