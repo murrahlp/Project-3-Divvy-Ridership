@@ -30,5 +30,5 @@ In addition to total daily demand, separate linear models were evaluated across 
 | **Casual Rides** | 1,257 | 
 | **Member Rides** | 2,091 | 
 
-*Feature Significance & Compound Storm Floor Risk:*
+*Feature Significance*
 - **mean temperature** (+361.5 rides/°F), **rainfall** (-7,101.3 rides/inch), and **max wind speed** (-329.9 rides/mph) drive all statistically significant variance, whereas `snowfall_sum` and `is_weekend` are statistically insignificant. 
