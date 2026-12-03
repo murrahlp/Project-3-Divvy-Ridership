@@ -5,7 +5,7 @@ Evaluated on the final 30% chronological holdout window (mid-September through D
 
 | Model / Benchmark | Predictors Used | Holdout MAE (Rides/Day) | 
 | :--- | :--- | :---: |
-| **Naive Lag Baseline** | Realized rides from 7 days prior | **3,141** |
+| **Lag Baseline** | Realized rides from 7 days prior | **3,141** |
 | **Linear Regression Model** | `temperature_2m_mean (°F)`, `precipitation_sum (inch)`, `snowfall_sum (inch)`, `wind_speed_10m_max (mp/h)`, `is_weekend` | **2,600** |
 
 ---
