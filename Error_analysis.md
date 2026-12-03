@@ -11,7 +11,6 @@ Evaluated on the final 30% chronological holdout window (mid-September through D
 ---
 
 ## 2. Primary Sources of Prediction Error
-Because the model predicts citywide daily demand from five daily weather and weekend inputs, residual errors cluster around four operational patterns:
 
 1. **Autumn Seasonal Transition & Daylight Loss (Asymmetric Split):**
    - Training on the first 70% of 2025 (January–mid-September) exposes the model primarily to warming spring and peak summer weather, while the 30% test set (mid-September–December) evaluates cooling autumn and early winter conditions. Because shorter autumn daylight hours and post-summer behavioral shifts dampen ridership faster than temperature alone predicts, the linear model tends to **over-predict** on mild October and November days.
@@ -31,5 +30,5 @@ In addition to total daily demand, separate linear models were evaluated across 
 | **Casual Rides** | 1,257 | 
 | **Member Rides** | 2,091 | 
 
-5. *Feature Significance & Compound Storm Floor Risk:*
-- OLS coefficient testing confirms that **mean temperature** (+361.5 rides/°F), **rainfall** (-7,101.3 rides/inch), and **max wind speed** (-329.9 rides/mph) drive all statistically significant variance, whereas `snowfall_sum` and `is_weekend` are statistically insignificant. 
+*Feature Significance & Compound Storm Floor Risk:*
+- **mean temperature** (+361.5 rides/°F), **rainfall** (-7,101.3 rides/inch), and **max wind speed** (-329.9 rides/mph) drive all statistically significant variance, whereas `snowfall_sum` and `is_weekend` are statistically insignificant. 
